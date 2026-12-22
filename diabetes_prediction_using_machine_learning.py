@@ -9,6 +9,7 @@ Original file is located at
 Import Dependices
 """
 
+from pathlib import Path
 import numpy as np
 import pandas as pd
 from sklearn.preprocessing import StandardScaler
@@ -20,10 +21,9 @@ from sklearn.metrics import accuracy_score
 PIMA Diabetes Datasets
 """
 
-# loading the diabetes dataset to pandas fram
-diabetes_datasets = pd.read_csv("/content/diabetes.csv")
-
-pd.read_csv?
+# loading the diabetes dataset to pandas DataFrame
+DATA_PATH = Path(__file__).resolve().parent / "data" / "diabetes.csv"
+diabetes_datasets = pd.read_csv(DATA_PATH)
 
 #printing first 5 rows of tha datasets
 diabetes_datasets.head()
@@ -46,7 +46,7 @@ diabetes_datasets['Outcome'].value_counts()
 diabetes_datasets.groupby('Outcome').mean()
 
 # Seperating data and lables
-X = diabetes_datasets.drop(columns = 'Outcome', axis=1) #axis=1 we droping column so 1 in row means 0
+X = diabetes_datasets.drop(columns='Outcome')
 y = diabetes_datasets['Outcome']
 
 print(X)

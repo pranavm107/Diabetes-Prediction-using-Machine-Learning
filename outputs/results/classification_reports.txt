@@ -1,0 +1,55 @@
+=== Logistic Regression ===
+                  precision    recall  f1-score   support
+
+Non-Diabetic (0)     0.7523    0.8200    0.7847       100
+    Diabetic (1)     0.6000    0.5000    0.5455        54
+
+        accuracy                         0.7078       154
+       macro avg     0.6761    0.6600    0.6651       154
+    weighted avg     0.6989    0.7078    0.7008       154
+
+
+=== Support Vector Machine ===
+                  precision    recall  f1-score   support
+
+Non-Diabetic (0)     0.7455    0.8200    0.7810       100
+    Diabetic (1)     0.5909    0.4815    0.5306        54
+
+        accuracy                         0.7013       154
+       macro avg     0.6682    0.6507    0.6558       154
+    weighted avg     0.6913    0.7013    0.6932       154
+
+
+=== Decision Tree ===
+                  precision    recall  f1-score   support
+
+Non-Diabetic (0)     0.7383    0.7900    0.7633       100
+    Diabetic (1)     0.5532    0.4815    0.5149        54
+
+        accuracy                         0.6818       154
+       macro avg     0.6458    0.6357    0.6391       154
+    weighted avg     0.6734    0.6818    0.6762       154
+
+
+=== Random Forest ===
+                  precision    recall  f1-score   support
+
+Non-Diabetic (0)     0.7850    0.8400    0.8116       100
+    Diabetic (1)     0.6596    0.5741    0.6139        54
+
+        accuracy                         0.7468       154
+       macro avg     0.7223    0.7070    0.7127       154
+    weighted avg     0.7410    0.7468    0.7423       154
+
+
+=== K-Nearest Neighbors ===
+                  precision    recall  f1-score   support
+
+Non-Diabetic (0)     0.7981    0.8300    0.8137       100
+    Diabetic (1)     0.6600    0.6111    0.6346        54
+
+        accuracy                         0.7532       154
+       macro avg     0.7290    0.7206    0.7242       154
+    weighted avg     0.7497    0.7532    0.7509       154
+
+

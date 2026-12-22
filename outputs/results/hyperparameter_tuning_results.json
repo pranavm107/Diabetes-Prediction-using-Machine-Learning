@@ -1,0 +1,79 @@
+{
+  "optimization_metric": "roc_auc",
+  "cv_folds": 5,
+  "models": {
+    "Logistic Regression": {
+      "optimization_metric": "roc_auc",
+      "best_cv_score": 0.8443867663344408,
+      "best_params": {
+        "C": 0.1,
+        "solver": "lbfgs"
+      },
+      "test_metrics": {
+        "Accuracy": 0.6883116883116883,
+        "Precision": 0.5652173913043478,
+        "Recall": 0.48148148148148145,
+        "F1-Score": 0.52,
+        "ROC-AUC": 0.8103703703703704
+      }
+    },
+    "Support Vector Machine": {
+      "optimization_metric": "roc_auc",
+      "best_cv_score": 0.8447383720930233,
+      "best_params": {
+        "C": 10.0,
+        "gamma": "scale",
+        "kernel": "linear"
+      },
+      "test_metrics": {
+        "Accuracy": 0.7012987012987013,
+        "Precision": 0.5909090909090909,
+        "Recall": 0.48148148148148145,
+        "F1-Score": 0.5306122448979592,
+        "ROC-AUC": 0.8137037037037037
+      }
+    },
+    "Random Forest": {
+      "optimization_metric": "roc_auc",
+      "best_cv_score": 0.8412153931339977,
+      "best_params": {
+        "max_depth": 4,
+        "min_samples_split": 10,
+        "n_estimators": 100
+      },
+      "test_metrics": {
+        "Accuracy": 0.7207792207792207,
+        "Precision": 0.6410256410256411,
+        "Recall": 0.46296296296296297,
+        "F1-Score": 0.5376344086021505,
+        "ROC-AUC": 0.8031481481481482
+      }
+    },
+    "K-Nearest Neighbors": {
+      "optimization_metric": "roc_auc",
+      "best_cv_score": 0.8328384551495016,
+      "best_params": {
+        "metric": "euclidean",
+        "n_neighbors": 15,
+        "weights": "distance"
+      },
+      "test_metrics": {
+        "Accuracy": 0.7337662337662337,
+        "Precision": 0.6444444444444445,
+        "Recall": 0.5370370370370371,
+        "F1-Score": 0.5858585858585859,
+        "ROC-AUC": 0.8068518518518518
+      }
+    }
+  },
+  "best_overall_model": {
+    "Model": "Support Vector Machine",
+    "Best_CV_ROC_AUC": 0.8447383720930233,
+    "Accuracy": 0.7012987012987013,
+    "Precision": 0.5909090909090909,
+    "Recall": 0.48148148148148145,
+    "F1-Score": 0.5306122448979592,
+    "ROC-AUC": 0.8137037037037037,
+    "Best_Params": "{\"C\": 10.0, \"gamma\": \"scale\", \"kernel\": \"linear\"}"
+  }
+}
